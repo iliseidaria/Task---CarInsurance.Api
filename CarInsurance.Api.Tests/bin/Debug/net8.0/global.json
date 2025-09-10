@@ -1,0 +1,13 @@
+{
+  "sdk": {
+    "version": "8.0.414"
+  },
+  "exclude": [
+    "**/bin",
+    "**/bower_components",
+    "**/jspm_packages",
+    "**/node_modules",
+    "**/obj",
+    "**/platforms"
+  ]
+}
